@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>W5 Grid - EX 4: Linglee Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="nav-rail">
+      <div class="brand">Linglee</div>
+      <nav aria-label="Primary">
+        <a class="active" href="#">Dashboard</a>
+        <a href="#">Classes</a>
+        <a href="#">Resources</a>
+        <a href="#">Learning plan</a>
+        <a href="#">Chat</a>
+        <a href="#">Settings</a>
+      </nav>
+      <div class="pro-box">
+        <p>Upgrade to <strong>PRO</strong> for more resources.</p>
+        <button type="button">Upgrade</button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <h1>Dashboard</h1>
+        <div class="meta">20 Sep 2019, Friday</div>
+      </header>
+
+      <section class="banner">
+        <div>
+          <h2>Welcome back Anna!</h2>
+          <p>You've learned <strong>80%</strong> of your goal this week! Keep it up and improve your results!</p>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="card">
+          <div class="card-head">
+            <h3>Latest results</h3>
+            <a href="#">More &rarr;</a>
+          </div>
+          <ul class="bars">
+            <li><span>Unit 5 - Technology</span><i style="--p:25%;--c:#f87171"></i><em>25%</em></li>
+            <li><span>Unit 12 - Ecology</span><i style="--p:44%;--c:#4f46e5"></i><em>44%</em></li>
+            <li><span>Unit 9 - Real estate</span><i style="--p:40%;--c:#6366f1"></i><em>40%</em></li>
+            <li><span>Unit 8 - Education</span><i style="--p:15%;--c:#f87171"></i><em>15%</em></li>
+            <li><span>Unit 16 - Job market</span><i style="--p:76%;--c:#4f46e5"></i><em>76%</em></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Time spent on learning</h3>
+            <span>Last week</span>
+          </div>
+          <div class="columns">
+            <div class="col" style="--h:70%"><span>Mon</span></div>
+            <div class="col" style="--h:88%"><span>Tue</span></div>
+            <div class="col" style="--h:92%"><span>Wed</span></div>
+            <div class="col" style="--h:78%"><span>Thu</span></div>
+            <div class="col" style="--h:84%"><span>Fri</span></div>
+            <div class="col" style="--h:68%"><span>Sat</span></div>
+            <div class="col" style="--h:74%"><span>Sun</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="courses">
+        <div class="card-head">
+          <h3>Your courses</h3>
+          <a href="#">More &rarr;</a>
+        </div>
+        <div class="course-grid">
+          <article class="course c1"><span>B2</span><div><small>Business English</small><strong>Grammar</strong></div></article>
+          <article class="course c2"><span>B2</span><div><small>Common English</small><strong>Phrasal verbs</strong></div></article>
+          <article class="course c3"><span>C1</span><div><small>Business Spanish</small><strong>Vocabulary</strong></div></article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="profile-rail">
+      <div class="logout">Logout &rarr;</div>
+      <div class="student">
+        <div class="avatar">AM</div>
+        <h2>Anna Morrison</h2>
+        <p>Student</p>
+      </div>
+      <div class="lang-card"><strong>B2</strong><div>English<small>High intermediate</small></div></div>
+      <div class="lang-card"><strong>C1</strong><div>Spanish<small>Advanced</small></div></div>
+      <section class="reminders">
+        <h3>Reminders</h3>
+        <ul>
+          <li><strong>Eng - Vocabulary test</strong><span>24 Sep 2019, Friday</span></li>
+          <li><strong>Eng - Send grammar homework</strong><span>29 Sep 2019, Wednesday</span></li>
+          <li><strong>Spanish - Send essay</strong><span>05 Oct 2019, Monday</span></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+</body>
+</html>

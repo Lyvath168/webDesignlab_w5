@@ -1,0 +1,57 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f1f5f9;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto 150px 150px auto;
+  gap: 20px;
+  background: #2f2f2f;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.box {
+  background: #2b88d8;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.a {
+  grid-column: 1 / -1;
+}
+
+.b {
+  grid-column: 1;
+  grid-row: 2 / span 2;
+}
+
+.c {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.d {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.e {
+  grid-column: 2 / span 2;
+  grid-row: 3;
+}
+
+.f {
+  grid-column: 1 / -1;
+}
